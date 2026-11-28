@@ -1,0 +1,83 @@
+seed 42 selesai
+seed 1 selesai
+seed 2 selesai
+seed 3 selesai
+seed 4 selesai
+seed 5 selesai
+seed 6 selesai
+seed 7 selesai
+              ROC_AUC        PR_AUC            F1        Recall        Precision        Accuracy       
+                 mean    std   mean    std   mean    std   mean    std      mean    std     mean    std
+model                                                                                                  
+Random Forest   0.785  0.005  0.519  0.013  0.538  0.012  0.687  0.040     0.444  0.024    0.708  0.023
+SVM             0.765  0.007  0.493  0.009  0.499  0.023  0.581  0.075     0.441  0.018    0.713  0.017
+XGBoost         0.790  0.010  0.554  0.019  0.531  0.024  0.603  0.062     0.477  0.019    0.737  0.014
+           model         pembanding  selisih_AUC  CI95_low  CI95_high
+0  Random Forest   Baseline musiman        0.117     0.073      0.160
+1  Random Forest  Baseline historis        0.075     0.019      0.134
+2        XGBoost   Baseline musiman        0.119     0.074      0.162
+3        XGBoost  Baseline historis        0.076     0.021      0.133
+4            SVM   Baseline musiman        0.085     0.045      0.125
+5            SVM  Baseline historis        0.043    -0.021      0.109
+6        XGBoost      Random Forest        0.002    -0.015      0.019
+7        XGBoost                SVM        0.033     0.010      0.058
+rolling 2023
+rolling 2024
+rolling 2025
+    tahun_uji              model  ROC_AUC  PR_AUC     F1  prevalensi_uji
+0        2023      Random Forest    0.867   0.299  0.294           0.068
+1        2023            XGBoost    0.857   0.330  0.327           0.068
+2        2023                SVM    0.877   0.302  0.339           0.068
+3        2023   Baseline musiman    0.761   0.140  0.253           0.068
+4        2023  Baseline historis    0.756   0.166  0.237           0.068
+5        2024      Random Forest    0.886   0.552  0.586           0.171
+6        2024            XGBoost    0.874   0.585  0.555           0.171
+7        2024                SVM    0.869   0.507  0.524           0.171
+8        2024   Baseline musiman    0.775   0.334  0.507           0.171
+9        2024  Baseline historis    0.673   0.286  0.364           0.171
+10       2025      Random Forest    0.788   0.537  0.533           0.248
+11       2025            XGBoost    0.789   0.560  0.521           0.248
+12       2025                SVM    0.756   0.490  0.494           0.248
+13       2025   Baseline musiman    0.670   0.350  0.502           0.248
+14       2025  Baseline historis    0.713   0.420  0.492           0.248
+AUC OOF seluruh data: 0.85 PR-AUC: 0.548 params: {'m__subsample': 0.8, 'm__n_estimators': 150, 'm__max_depth': 4, 'm__learning_rate': 0.1}
+Spearman skor vs frekuensi historis: 0.961
+  kabupaten_kota  skor_bahaya  kelas  frekuensi_bulan_banjir
+        PASURUAN        0.462 Tinggi                   0.458
+          GRESIK        0.448 Tinggi                   0.444
+          JEMBER        0.423 Tinggi                   0.444
+       MOJOKERTO        0.378 Tinggi                   0.347
+      BOJONEGORO        0.351 Tinggi                   0.347
+        LUMAJANG        0.339 Tinggi                   0.236
+          MALANG        0.329 Tinggi                   0.236
+     PROBOLINGGO        0.312 Tinggi                   0.236
+        LAMONGAN        0.305 Tinggi                   0.292
+          MADIUN        0.291 Tinggi                   0.278
+         JOMBANG        0.284 Tinggi                   0.319
+      BANYUWANGI        0.278 Tinggi                   0.222
+       SITUBONDO        0.272 Tinggi                   0.236
+           TUBAN        0.265 Sedang                   0.194
+   KOTA PASURUAN        0.263 Sedang                   0.250
+       PAMEKASAN        0.251 Sedang                   0.181
+         NGANJUK        0.238 Sedang                   0.194
+        PONOROGO        0.231 Sedang                   0.194
+        SIDOARJO        0.221 Sedang                   0.236
+       BANGKALAN        0.206 Sedang                   0.153
+          BLITAR        0.204 Sedang                   0.111
+         SAMPANG        0.198 Sedang                   0.139
+       BONDOWOSO        0.192 Sedang                   0.153
+         SUMENEP        0.191 Sedang                   0.097
+     KOTA MALANG        0.189 Sedang                   0.153
+          KEDIRI        0.183 Rendah                   0.125
+     TULUNGAGUNG        0.177 Rendah                   0.069
+      TRENGGALEK        0.153 Rendah                   0.139
+           NGAWI        0.145 Rendah                   0.097
+         MAGETAN        0.137 Rendah                   0.069
+KOTA PROBOLINGGO        0.136 Rendah                   0.069
+       KOTA BATU        0.109 Rendah                   0.069
+         PACITAN        0.107 Rendah                   0.056
+   KOTA SURABAYA        0.104 Rendah                   0.014
+     KOTA KEDIRI        0.075 Rendah                   0.028
+     KOTA BLITAR        0.047 Rendah                   0.028
+  KOTA MOJOKERTO        0.046 Rendah                   0.014
+     KOTA MADIUN        0.040 Rendah                   0.042
